@@ -39,6 +39,50 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
+## STAR Candidates (Complete Manually)
+
+<!-- Added by /setup (Path A) on 2026-12-09. Fill in S/T/A/R in your own words before using in interviews. -->
+
+### Timing-attack protection on API Notes login
+**Source:** CV / Portfolio - API Notes (independent project)
+**What happened:** Protected the login so response time does not reveal which emails are registered, and verified it with a dedicated security test.
+**Why it matters:** "Tell me about a security issue you handled", "How do you test your code?", "Describe attention to detail"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Taking the E-commerce project to production
+**Source:** CV / Portfolio - E-commerce (independent project)
+**What happened:** Deployed the FastAPI backend on FastAPI Cloud (api.raudev-h.pro) and the React store on Vercel (shop.raudev-h.pro) with a custom domain and DNS on Hostinger.
+**Why it matters:** "Walk me through a project end to end", "Tell me about something you learned on your own", "Have you deployed to production?"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Graph Dominion - team of 5 with branches and pull requests
+**Source:** CV / Portfolio - Graph Dominion (Data Structures team project)
+**What happened:** Built the economy and construction model, its JUnit 5 tests and the class diagram; 50+ commits via feature branches and PRs onto develop.
+**Why it matters:** "Tell me about working in a team", "How do you handle code review / Git workflow?", "Describe a disagreement in a team"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Teaching C as Student Teaching Assistant (CUJAE)
+**Source:** CV / Portfolio - Alumno Ayudante, Introducción a la Programación (2025 - present)
+**What happened:** Tutors first-year students in C (control structures, functions, arrays, pointers) and helps the professor prepare exercises.
+**Why it matters:** "Explain a technical concept to a non-expert", "Tell me about a time you helped someone learn", communication questions
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
 ## Common Tough Questions
 
 ### "Why did you leave [previous company]?"
