@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Raúl Alberto Hechavarría Mantilla
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Raúl Alberto Hechavarría Mantilla, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,79 +13,72 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Raúl Alberto Hechavarría Mantilla
+- **Location:** La Habana, Cuba (remote only; will not relocate abroad)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
-
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+  | Spanish | Native |
+  | English | B1 |
+- **CV language:** Match the posting's language (Spanish or English)
+- **Contact:** raulalbertohechavarria@gmail.com · github.com/raudev-h · raudev-h.pro · linkedin.com/in/raul-hechavarria-mantilla-133325453 · **never include a phone number**
+- **Status:** Computer Engineering student at CUJAE (expected Jul 2028), Student Teaching Assistant since 2025. Available ~30 h/week for full-time, part-time or freelance remote work.
+- **LinkedIn headline:** "Desarrollador Backend Junior (Python / FastAPI)"
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Ingeniería Informática (Computer Engineering), in progress** (Sep 2024 - Jul 2028 expected) - Universidad Tecnológica de La Habana (CUJAE)
+  - Topics: programming, data structures (graph-based RTS game as final project)
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Alumno Ayudante (Student Teaching Assistant), Introducción a la Programación** (2025 - present) - **CUJAE** (La Habana, Cuba)
+  - Tutors first-year students in C: control structures, functions, arrays and pointers
+  - Supports the professor preparing exercises and resolving students' questions
+  - Technical explanation and communication in front of groups
+
+### Independent Projects
+- **E-commerce** (in production): FastAPI + SQLAlchemy 2 + PostgreSQL API with JWT, catalogue, cart, orders, admin, Cloudinary uploads, Alembic, pytest; React + Vite store. API on FastAPI Cloud (api.raudev-h.pro), store on Vercel (shop.raudev-h.pro), DNS on Hostinger.
+- **API Notes**: async multi-user FastAPI API (asyncpg), layered architecture, JWT + Argon2, timing-attack-safe login with dedicated security test, unit/integration/security tests.
+- **Graph Dominion**: Java/JavaFX/FXGL RTS game, team of 5; economy/construction model, JUnit 5 tests, class diagram, 50+ commits via PRs.
+- **Library Management System**: FastAPI + Pydantic v2 + React; business rules, pytest/httpx integration tests.
+- **Links Website**: Python + Reflex.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python, FastAPI, REST APIs, SQLAlchemy 2 (sync/async), Alembic, PostgreSQL, JWT auth, pytest (unit, integration, security)
+- **Secondary:** Java, C, Bash, Docker, CI/CD with GitLab, Supabase, deployment (FastAPI Cloud, Vercel), Cloudinary
+- **Learning (not a target):** JavaScript (basic), HTML, CSS, React, Vite, Tailwind CSS
+- **AI-assisted development:** Claude Code, agents, MCP, spec-driven development, Ollama
+- **Software:** Git, GitHub, GitLab, Linux (Ubuntu, WSL), Notion, draw.io
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Desarrollo con IA: de 0 a Producción** (MoureDev / BIG school) - 6h - completed 20/03/2026
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Easy to work with** - described by peers as friendly (ameno) and easy to collaborate with
+- **Good communicator** - explains technical concepts to first-year students as a teaching assistant
+- **Strengths:** communication, self-directed learning, testing discipline, shipping projects to production
+- **Growth areas:** no professional industry experience yet; English at B1
+- **Thrives in:** teams with close guidance and mentorship from senior developers
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Backend development with Python/FastAPI (energized by basically any backend task)
+- AI-assisted development (Claude Code, agents, MCP)
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Any sector, remote: product companies, startups, agencies and freelance clients worldwide
+- Roles: Junior Backend / Python / FastAPI Developer, Backend Intern/Trainee, Junior Software Engineer, junior AI/LLM integration, Python QA / test automation
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Not 100% remote, or requires relocating abroad
+- Frontend-focused roles, technical support roles, night shifts
+- Pay below 150 USD/month
+- Requires more than ~30 h/week (flag, don't auto-reject, if close)
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

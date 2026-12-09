@@ -1,8 +1,7 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Raúl Alberto Hechavarría Mantilla
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -40,7 +39,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Raúl Alberto Hechavarría Mantilla - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -50,13 +49,12 @@
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
-% If you have no address to list, DELETE this whole line. \address{}{}{} fails
-% with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Raúl Alberto}{Hechavarría Mantilla}
+\address{La Habana, Cuba}{}{}
+% No phone number: the candidate does not share one. Never add \phone.
+\email{raulalbertohechavarria@gmail.com}
+\homepage{raudev-h.pro}
+\extrainfo{\href{https://www.linkedin.com/in/raul-hechavarria-mantilla-133325453/}{LinkedIn}, \href{https://github.com/raudev-h}{GitHub}}
 
 \begin{document}
 
@@ -67,7 +65,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Junior backend developer specialized in Python and FastAPI, studying Computer Engineering at CUJAE. I design and ship REST APIs end to end: SQLAlchemy 2 and PostgreSQL data models, Alembic migrations, JWT authentication, and pytest suites covering unit, integration and security cases. My e-commerce API runs in production on FastAPI Cloud with its React storefront on Vercel. I work daily with AI-assisted development (Claude Code, agents, MCP) and I am looking for a remote team where I can contribute from day one and keep growing through code review and mentorship.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -77,15 +75,17 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Backend \& APIs}: Python, FastAPI, REST API design, Pydantic v2, layered architecture (routers, services, repositories), JWT authentication, Argon2 password hashing.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Databases}: PostgreSQL, SQLAlchemy 2 (sync and async with asyncpg), Alembic migrations, Supabase.
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Testing}: pytest, pytest-asyncio and httpx; unit, integration and security tests (including timing-attack protection on login); JUnit 5.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{DevOps \& Deployment}: Docker, CI/CD with GitLab, deployment on FastAPI Cloud and Vercel, custom domains and DNS, Cloudinary.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{AI-assisted Development}: Claude Code, agents, MCP, spec-driven development, Ollama.
+
+\item \textbf{Other Languages \& Tools}: Java, C, Bash, Git (feature branches and pull requests), GitHub, GitLab, Linux (Ubuntu, WSL). Learning: JavaScript, React, Vite.
 
 \end{itemize}
 
@@ -97,32 +97,54 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{2025--Present}{Student Teaching Assistant, Introduction to Programming}{Universidad Tecnológica de La Habana (CUJAE)}{La Habana, Cuba}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item {Tutor first-year students in C programming: control structures, functions, arrays and pointers.}
+    \item {Support the professor preparing exercises and resolving students' questions.}
+    \item {Explain technical concepts clearly to groups of students.}
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     PROJECTS
+% ============================================================
+
+\section{Projects}
+\vspace{3pt}
+\begin{itemize}
+
+\item{\cventry{}{E-commerce: full-stack online store (in production)}{Python, FastAPI, PostgreSQL, SQLAlchemy 2, Alembic, JWT, pytest, React}{\href{https://shop.raudev-h.pro}{shop.raudev-h.pro}}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Built a REST API with FastAPI, SQLAlchemy 2 and PostgreSQL: JWT authentication, category and product catalogue, cart, orders and admin panel.}
+    \item {Integrated product image upload to Cloudinary and managed the database schema with Alembic migrations.}
+    \item {Wrote tests with pytest and pytest-asyncio; built the storefront in React and Vite, consuming the API with Axios.}
+    \item {Deployed the API on FastAPI Cloud (api.raudev-h.pro) and the store on Vercel, with a custom domain and DNS records configured on Hostinger.}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{}{API Notes: multi-user async REST API}{Python, FastAPI, PostgreSQL, SQLAlchemy 2, Alembic, JWT, pytest}{\href{https://github.com/raudev-h/API-Notes}{GitHub}}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item {Built an asynchronous multi-user API with FastAPI, SQLAlchemy 2 (asyncpg) and PostgreSQL, with JWT authentication and Argon2 password hashing.}
+    \item {Designed a layered architecture (routers, services, repositories) with domain exceptions translated to HTTP responses in a single handler.}
+    \item {Protected login against timing attacks so it does not reveal which emails are registered, verified by a dedicated security test.}
+    \item {Wrote unit, integration and security tests with pytest, pytest-asyncio and httpx.}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{}{Graph Dominion: real-time strategy game (team of 5)}{Java, JavaFX, FXGL, JUnit 5}{\href{https://github.com/raudev-h/Data-Structure-The-Game/tree/develop}{GitHub}}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item {Final Data Structures project with the territory map modelled as a graph; implemented the economy and construction model (town hall, houses, military bases, resources, unit training).}
+    \item {Wrote JUnit 5 unit tests, designed the class diagram, and worked with feature branches and pull requests onto develop (50+ commits).}
+\end{itemize}}}
+
+\vspace{3pt}
+
+\item{\cventry{}{Library Management System}{Python, FastAPI, Pydantic v2, pytest, React}{\href{https://github.com/raudev-h/Library-System}{GitHub}}{}{\vspace{1pt}
+\begin{itemize}
+    \item {REST API for users, books, authors and loans with business rules (per-user loan limit, availability control, soft delete); integration tests with pytest and httpx; React SPA.}
 \end{itemize}}}
 
 \end{itemize}
@@ -135,14 +157,12 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
+\item{\cventry{2024--2028}{B.Eng. in Computer Engineering (in progress, expected July 2028)}{Universidad Tecnológica de La Habana (CUJAE)}{La Habana, Cuba}{}{}}
 
 \vspace{3pt}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2026}{Desarrollo con IA: de 0 a Producción (6h)}{MoureDev / BIG school}{}{}{\vspace{1pt}
+AI editors, agents, MCP, skills, workflows, CI/CD and security.
 }}
 
 \end{itemize}
@@ -154,27 +174,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item {Spanish (native), English (B1).}
 \end{itemize}
 
 % ============================================================

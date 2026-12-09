@@ -76,7 +76,7 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     TITLE NAME
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\namesection{}{\Huge{[YOUR_NAME]}}{  \href{mailto:[YOUR_EMAIL]}{[YOUR_EMAIL]} | [YOUR_PHONE] |  \urlstyle{same}\href{[YOUR_LINKEDIN_URL]}{LinkedIn}
+\namesection{}{\Huge{Raúl Alberto Hechavarría Mantilla}}{  \href{mailto:raulalbertohechavarria@gmail.com}{raulalbertohechavarria@gmail.com} | \urlstyle{same}\href{https://raudev-h.pro}{raudev-h.pro} | \href{https://github.com/raudev-h}{GitHub} | \href{https://www.linkedin.com/in/raul-hechavarria-mantilla-133325453/}{LinkedIn}
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -108,7 +108,7 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 % doubled break triggers "! LaTeX Error: There's no line here to end."
 \closing{Kind regards,}
 
-\signature{[YOUR_NAME]}
+\signature{Raúl Alberto Hechavarría Mantilla}
 \end{flushright}
 \end{document}
 ```

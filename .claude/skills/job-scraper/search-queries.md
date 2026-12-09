@@ -12,69 +12,84 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by `linkedin-search` CLI
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+The candidate is in La Habana, Cuba and only accepts **100% remote** work (full-time, part-time or freelance, ~30 h/week). Search remote listings worldwide; there is no commute radius.
 
-Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+Primary (installed CLIs):
+- **linkedin-search** CLI - run with `--remote remote` and locations such as `"Latin America"`, `"Spain"`, `"European Union"`, `"Worldwide"`; also covered by `site:linkedin.com/jobs`
+- **freehire-search** CLI - country-agnostic
+
+Secondary (WebSearch fallback, remote-friendly boards):
+- **getonbrd.com** - LATAM tech jobs, many remote
+- **remoteok.com**, **weworkremotely.com** - remote-only boards (check location restrictions)
+- **workana.com** - LATAM freelance marketplace
+- Company career pages via `site:` searches
 
 ## Query Categories
 
-Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Write each category in **English and Spanish** (the candidate's Languages table: Spanish native, English B1). Always add a remote term (`remote` / `remoto`). Prefer postings that say junior, trainee, intern or 0-2 years.
 
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
+### Priority 1: Junior Python backend development (FastAPI)
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
-
-These match your strongest and most desired career direction.
+The strongest and most desired direction.
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:linkedin.com/jobs "junior backend developer" python remote
+site:linkedin.com/jobs "FastAPI" developer junior remote
+site:linkedin.com/jobs "desarrollador backend junior" python remoto
+site:getonbrd.com python backend junior remoto
+site:getonbrd.com FastAPI
+"junior python developer" remote LATAM
+"backend trainee" OR "backend intern" python remote
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
-
-These match your domain expertise.
-
+CLI examples:
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+bun run .agents/skills/linkedin-search/cli/src/cli.ts search --location "Latin America" --query "junior python backend" --remote remote --jobage 14
+bun run .agents/skills/linkedin-search/cli/src/cli.ts search --location "Spain" --query "desarrollador python junior" --remote remote --jobage 14
+bun run .agents/skills/linkedin-search/cli/src/cli.ts search --location "Worldwide" --query "FastAPI developer" --remote remote --jobage 14
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 2: APIs, databases and Python freelance work
 
-Adjacent roles you could pivot into.
-
-```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
-```
-
-### Priority 4: Broader Technical / Consulting
-
-Wider net for general technical roles.
+Backend work by function: API development, PostgreSQL/SQLAlchemy, freelance API projects.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "python developer" PostgreSQL junior remote
+site:workana.com FastAPI OR "API REST" python
+site:getonbrd.com "desarrollador python" remoto
+"freelance" "FastAPI" developer remote
+"desarrollador python" "medio tiempo" OR "part-time" remoto
+```
+
+### Priority 3: Adjacent roles - junior AI/LLM integration and Python QA / test automation
+
+Adjacent roles the profile supports: AI-assisted development (Claude Code, agents, MCP) and testing discipline (pytest).
+
+```
+site:linkedin.com/jobs "junior AI engineer" python remote
+site:linkedin.com/jobs "LLM" "python" junior developer remote
+"AI integration" OR "LLM integration" junior python remote
+site:linkedin.com/jobs "QA automation" python pytest junior remote
+"test automation" pytest junior remoto
+```
+
+### Priority 4: Broader junior software roles
+
+Wider net. Skip results that are frontend-focused, technical support, or night shift.
+
+```
+site:linkedin.com/jobs "junior software engineer" python remote
+site:linkedin.com/jobs "desarrollador de software junior" remoto
+site:getonbrd.com junior developer remoto
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+No commute: the candidate works from La Habana, Cuba, remote only. For each result check:
+- **Ideal:** remote worldwide / anywhere, remote LATAM, remote Spanish-speaking teams
+- **Acceptable:** remote in a region that explicitly includes Cuba or "all countries"
+- **Borderline (flag):** US-based employer or US payroll/contractor platform (US sanctions on Cuba may block payment), unspecified remote region, fixed timezone far from Cuba (UTC-5/-4)
+- **Exclude:** on-site or hybrid; remote restricted to a country/region that excludes Cuba; relocation required; night shifts; frontend-only or technical-support roles; pay below 150 USD/month
 
 ## Language Filter
 

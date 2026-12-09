@@ -16,7 +16,8 @@ and documents/diplomas/ on 2026-12-09. -->
 - **GitHub:** https://github.com/raudev-h
 - **Portfolio:** https://raudev-h.pro
 - **Status:** Computer Engineering student at CUJAE (expected graduation July 2028); Student Teaching Assistant (Alumno Ayudante) since 2025
-- **Constraints:** [YOUR_COMMUTE_OR_LOCATION_CONSTRAINTS]
+- **Availability:** ~30 h/week; full-time, part-time or freelance
+- **Constraints:** 100% remote only from La Habana, Cuba; will not relocate abroad. Cuba residency: US-sanctions restrictions may block some US employers and payment platforms (see Eligibility Gate in 04-job-evaluation.md). Minimum pay 150 USD/month.
 
 ### Languages
 

@@ -30,6 +30,17 @@ If the candidate's permit also constrains *hours* or *start date* (a student vis
 
 A role that fails this gate is not scored and not drafted. Everything below applies only to roles that pass it.
 
+### Candidate-specific gate: remote from Cuba
+
+The candidate lives in La Habana, Cuba and works **remote only**. Before scoring, check:
+
+1. **Location eligibility of the remote role.** Many "remote" postings are restricted to a country or region ("Remote - US only", "must reside in the EU", "LATAM excluding..."). If the posting restricts residency to a region that does not include Cuba, **FAIL** and quote the wording. "Remote - LATAM" or "Remote - worldwide/anywhere" is a PASS on this point.
+2. **US sanctions on Cuba.** US-based employers and many US payment/payroll platforms are restricted from paying residents of Cuba. If the employer or its payroll/contractor platform is US-based, or the posting says applicants from "sanctioned/embargoed countries" are excluded, **FLAG** it (or FAIL if Cuba is explicitly excluded) and tell the candidate so he can judge whether he can actually get paid. Do not silently pass these.
+3. **Hours.** The candidate can work about **30 h/week**. Full-time roles requiring 40 h with fixed hours: FLAG, do not auto-reject. Night shifts: FAIL (deal-breaker).
+4. **Pay floor.** Below **150 USD/month** (or equivalent): FAIL.
+
+Payment method: not yet recorded in the profile; ask the candidate if a posting depends on a specific payout platform.
+
 ## Language Gate — run before scoring
 
 This gate checks a posting's language requirements against what the candidate actually speaks. It is not one of the five Scoring Dimensions below - it runs before them, structured the same way as the Eligibility Gate above: read the posting, classify against profile data, and treat a hard mismatch as FAIL before scoring. Its verdict is tracked downstream: `/rank` records the result as `language_gate` (PASS/FAIL/FLAG) with a supporting `language_note`, persists both into `seen_jobs.json`, and treats a FAIL as a shortlist veto; `/scrape` surfaces the flag in its results table and carries a language-override rule for postings whose ad language differs from the role's working language. `/apply`'s language detection (Step 1, which extracts a posting's required language generically) feeds this same check.
@@ -60,9 +71,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Python, FastAPI, REST API design, SQLAlchemy 2 (incl. async), Alembic, PostgreSQL, JWT auth, pytest (unit/integration/security), deploying FastAPI apps
+**Moderate match areas:** Docker, CI/CD with GitLab, Supabase, Java, C, Bash, Git team workflow (PRs), AI-assisted development (Claude Code, agents, MCP), Pydantic v2
+**Weak match areas:** frontend (JavaScript basic; React/HTML/CSS still learning), Django/Flask, Node.js, Go, cloud providers (AWS/GCP/Azure), Kubernetes, message queues (Kafka/RabbitMQ), Redis/caching, data engineering, ML model training, professional English (B1)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +85,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** none in industry yet; strongest evidence is production-deployed personal backend projects (E-commerce, API Notes)
+**Moderate:** teaching/tutoring programming (Student Teaching Assistant, CUJAE), 5-person academic team project with PR workflow
+**Entry-level:** all professional roles. Target postings that say junior, trainee, intern or 0-2 years. Postings requiring 3+ years of professional experience score low here.
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -107,19 +118,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Land a first paid remote backend role (Python/FastAPI) while finishing the degree
+- Grow under close mentorship and code review from senior developers
+- Build professional experience in backend and AI-assisted development (LLM integrations, agents, MCP)
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: practically any backend task: API design, databases, testing, deployment, AI/LLM integrations
+- Tasks that drain: frontend-focused work, technical support / helpdesk, night shifts (these three are deal-breakers when they are the core of the role)
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: student; minimum acceptable pay 150 USD/month; open to full-time, part-time or freelance
+- **Flexibility**: ~30 h/week alongside university studies (CUJAE, until Jul 2028); no night shifts; remote only
+- **Professional development**: mentorship, code review, first industry experience, improving English
 
 ### 6. Salary Benchmark (Optional)
 

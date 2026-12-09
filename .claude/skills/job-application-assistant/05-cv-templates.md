@@ -59,7 +59,7 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Raúl Alberto Hechavarría Mantilla - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -69,13 +69,14 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Raúl Alberto}{Hechavarría Mantilla}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\address{La Habana, Cuba}{}{}
+% No phone number: the candidate does not share one. Never add \phone.
+\email{raulalbertohechavarria@gmail.com}
+\homepage{raudev-h.pro}
+\extrainfo{\href{https://www.linkedin.com/in/raul-hechavarria-mantilla-133325453/}{LinkedIn}, \href{https://github.com/raudev-h}{GitHub}}
 
 \begin{document}
 \makecvtitle
@@ -137,11 +138,17 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Junior Backend / Python / FastAPI Developer roles (EN):**
+> Junior backend developer specialized in Python and FastAPI, studying Computer Engineering at CUJAE. I design and ship REST APIs end to end: SQLAlchemy 2 and PostgreSQL data models, Alembic migrations, JWT authentication, and test suites with pytest covering unit, integration and security cases. My e-commerce API runs in production on FastAPI Cloud with its React storefront on Vercel. I am looking for a remote team where I can contribute from day one and keep growing through code review and mentorship.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**Para puestos de Desarrollador Backend Junior / Python / FastAPI (ES):**
+> Desarrollador backend junior especializado en Python y FastAPI, estudiante de Ingeniería Informática en la CUJAE. Diseño y despliego APIs REST de principio a fin: modelos con SQLAlchemy 2 y PostgreSQL, migraciones con Alembic, autenticación JWT y tests con pytest (unitarios, de integración y de seguridad). Mi API de e-commerce está en producción en FastAPI Cloud, con la tienda en React desplegada en Vercel. Busco un equipo remoto donde aportar desde el primer día y seguir creciendo con revisión de código y mentoría.
+
+**For junior AI / LLM integration roles (EN):**
+> Python backend developer who builds with AI-assisted workflows daily: Claude Code, agents, MCP and spec-driven development, trained through MoureDev / BIG school's "Desarrollo con IA: de 0 a Producción". I bring a solid FastAPI and PostgreSQL foundation, tested and deployed to production, to integrate LLM features into real backends.
+
+**For Python QA / test automation roles (EN):**
+> Python developer with a testing-first habit: pytest, pytest-asyncio and httpx suites covering unit, integration and security cases, including a test proving a login endpoint does not leak registered emails through response timing. Comfortable reading backend code, designing test cases and running them in GitLab CI/CD.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 
